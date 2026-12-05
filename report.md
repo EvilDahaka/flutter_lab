@@ -18,34 +18,34 @@
 ### Результат flutter doctor
 Перевірка Flutter, Android toolchain та Android Studio.
 
-![Результат flutter doctor](screenshots/01_flutter_doctor.png)
+![Результат flutter doctor](screenshots/Результат flutter doctor.png)
 
 ### Запуск проєкту в Android Studio
 Відкритий проєкт і запущений застосунок.
 
-![Запуск проєкту в Android Studio](screenshots/02_android_studio.png)
+![Запуск проєкту в Android Studio](screenshots/Запуск в андроід студіо.png)
 
 ### Екран «Меню»
 Головний екран кав’ярні «Зерно» з переліком товарів.
 
-![Екран «Меню»](screenshots/03_menu.jpg)
+![Екран «Меню»](screenshots/Головна сторінка.jpg)
 
 ### Екран «Деталі товару»
 Перегляд інформації про вибраний товар.
 
-![Екран «Деталі товару»](screenshots/04_product_details.jpg)
+![Екран «Деталі товару»](screenshots/картка товару.jpg)
 
 ### Фільтр категорій
 Фільтрація товарів за категоріями.
 
-![Фільтр категорій](screenshots/06_categories.jpg)
+![Фільтр категорій](screenshots/категорії.jpg)
 
 ### Екран «Кошик»
 Перегляд доданого товару в кошику.
 
-![Екран «Кошик»](screenshots/07_cart.jpg)
+![Екран «Кошик»](screenshots/Кошик з товаром.jpg)
 
 ### Видалення товару з кошика
 Приклад видалення позиції з кошика.
 
-![Видалення товару з кошика](screenshots/08_cart_after_delete.jpg)
+![Видалення товару з кошика](screenshots/видалення товару з кошика.jpg)
